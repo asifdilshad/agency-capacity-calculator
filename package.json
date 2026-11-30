@@ -1,0 +1,13 @@
+{
+  "name": "agency-capacity-calculator",
+  "version": "1.0.0",
+  "description": "Find the bottleneck stage in an SEO, AEO or GEO agency's delivery process and how many accounts the team can hold before it breaks.",
+  "main": "capacity-core.js",
+  "scripts": {
+    "test": "node test_core.js && node test_core_extra.js",
+    "example": "node example.js"
+  },
+  "keywords": ["seo", "aeo", "geo", "agency-operations", "capacity-planning"],
+  "license": "MIT",
+  "private": false
+}
