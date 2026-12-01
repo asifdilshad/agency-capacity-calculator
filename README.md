@@ -1,5 +1,7 @@
 # Agency capacity calculator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24683662.svg)](https://doi.org/10.5281/zenodo.24683662)
+
 Find the bottleneck stage in an SEO, AEO or GEO agency's delivery process, and how many accounts the team can hold before something breaks.
 
 This is the calculation core behind the [agency capacity calculator](https://asifdilshad.com/tools/agency-capacity-calculator) on asifdilshad.com. It is plain JavaScript with no dependencies and no DOM, so you can run it in Node, drop it into a page, or read the formulas.
@@ -114,3 +116,7 @@ MIT. See [LICENSE](LICENSE).
 ## Author
 
 [Asif Dilshad](https://asifdilshad.com), SEO & AEO / GEO operations and fulfillment consultant for agencies.
+
+## Cite this
+
+Dilshad, A. (2026). Agency capacity calculator (v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24683662
